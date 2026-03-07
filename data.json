@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Pluto"
+    },
+    {
+        "id": 2,
+        "name": "Neptune"
+    },
+    {
+        "id": 3,
+        "name": "Uranus"
+    },
+    {
+        "id": 4,
+        "name": "Saturn"
+    },
+    {
+        "id": 5,
+        "name": "Jupiter"
+    },
+    {
+        "id": 6,
+        "name": "Mars"
+    },
+    {
+        "id": 7,
+        "name": "Earth"
+    },
+    {
+        "id": 8,
+        "name": "Venus"
+    },
+    {
+        "id": 9,
+        "name": "Mercury"
+    },
+    {
+        "description": "This JSON file contains an array of objects, each representing a planet in our solar system. Each object has two properties: 'id' which is a unique identifier for the planet, and 'name' which is the name of the planet. The planets are listed in order from Pluto (the farthest) to Mercury (the closest to the Sun)."
+    }
+]
+
